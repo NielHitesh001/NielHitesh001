@@ -1,0 +1,101 @@
+{
+  "username": "NielHitesh001",
+  "displayName": "NIEL",
+  "fullName": "Niel Hitesh",
+  "role": "Low-latency LOB & HFT systems, liquidity graphs & LEO satcom sims.",
+  "location": "Bengaluru, India",
+  "company": "Bastian Capital",
+  "theme": "black",
+  "about": [
+    {
+      "message": "building Desk_bot & tuning low-latency market data pipelines",
+      "date": "today"
+    },
+    {
+      "message": "simulating LEO satellite ad hoc routing with SGP4 & WebGL",
+      "date": "this week"
+    },
+    {
+      "message": "shipped Varta epistemic news engine & Fort NSE/BSE LOB sim",
+      "date": "last month"
+    },
+    {
+      "message": "started building HERMES (<500 ns C++/Rust HFT architecture)",
+      "date": "2026"
+    }
+  ],
+  "stack": [
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "Rust", "icon": "rust" },
+    { "name": "Python", "icon": "python" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Neo4j", "icon": "neo4j" },
+    { "name": "SQLite", "icon": "sqlite" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "WebGL", "icon": "webgl" },
+    { "name": "Streamlit", "icon": "streamlit" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "projects": [
+    {
+      "name": "HERMES",
+      "url": "https://github.com/NielHitesh001/HERMES",
+      "description": "Ultra-low-latency HFT system targeting <500 ns tick-to-order with lock-free SPSC rings & SIMD LOB.",
+      "language": "C++",
+      "tags": ["HFT", "SIMD", "Rust"]
+    },
+    {
+      "name": "satcom-protocol",
+      "url": "https://github.com/NielHitesh001/satcom-protocol",
+      "description": "Discrete-event LEO satellite ad hoc routing simulator driven by SGP4 orbital mechanics & WebGL.",
+      "language": "Python",
+      "tags": ["SGP4", "WebGL", "LEO"]
+    },
+    {
+      "name": "Varta",
+      "url": "https://github.com/NielHitesh001/Varta",
+      "description": "Forensic news intelligence & epistemic verification engine with 5-tier corroboration pipeline.",
+      "language": "TypeScript",
+      "tags": ["NLP", "React", "Verification"]
+    },
+    {
+      "name": "Fort",
+      "url": "https://github.com/NielHitesh001/Fort",
+      "description": "In-process Limit Order Book research simulator with historical NSE/BSE cash equities backtesting.",
+      "language": "C++",
+      "tags": ["LOB", "Backtest", "NSE/BSE"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@NielHitesh001",
+      "url": "https://github.com/NielHitesh001",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "neel-hitesh",
+      "url": "https://www.linkedin.com/in/neel-hitesh-8bb14a314",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "patil.hitesh@s.amity.edu",
+      "url": "mailto:patil.hitesh@s.amity.edu",
+      "icon": "mail"
+    },
+    {
+      "label": "Repositories",
+      "handle": "17+ public",
+      "url": "https://github.com/NielHitesh001?tab=repositories",
+      "icon": "code"
+    }
+  ]
+}
