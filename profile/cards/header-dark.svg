@@ -82,9 +82,9 @@
     <g transform="translate(436.4, 370)">
       <rect x="0" y="0" width="212" height="28" rx="6" fill="#161618" stroke="#2C2C31" stroke-width="1"/>
       <rect x="10" y="9" width="10" height="10" rx="2" fill="#FAFAFA"/>
-      <text x="28" y="18.5" font-size="12" font-weight="700" fill="#FAFAFA">133 contributions</text>
+      <text x="28" y="18.5" font-size="12" font-weight="700" fill="#FAFAFA">134 contributions</text>
       <rect x="224" y="0" width="128" height="28" rx="6" fill="#161618" stroke="#2C2C31" stroke-width="1"/>
-      <text x="288" y="18.5" text-anchor="middle" font-size="12" font-weight="700" fill="#9A9AA2">18 public repos</text>
+      <text x="288" y="18.5" text-anchor="middle" font-size="12" font-weight="700" fill="#9A9AA2">19 public repos</text>
       <rect x="364" y="0" width="108" height="28" rx="6" fill="#161618" stroke="#2C2C31" stroke-width="1"/>
       <text x="418" y="18.5" text-anchor="middle" font-size="12" font-weight="700" fill="#9A9AA2">16 stars</text>
     </g>

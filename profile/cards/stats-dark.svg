@@ -66,7 +66,7 @@
       <text class="lbl-num" x="428.20000000000005" y="142" text-anchor="middle" font-size="16" font-weight="700" fill="#FAFAFA" style="animation-delay:1s">16</text>
       <text x="428.20000000000005" y="272" text-anchor="middle" font-size="12" font-weight="700" fill="#9A9AA2">Stars</text>
     <rect class="blk" x="518" y="232" width="46" height="12" rx="2.5" fill="#2D2D32" style="animation-delay:0.56s"/><rect class="blk" x="518" y="216" width="46" height="12" rx="2.5" fill="#2D2D32" style="animation-delay:0.64s"/><rect class="blk" x="518" y="200" width="46" height="12" rx="2.5" fill="#5A5A62" style="animation-delay:0.72s"/><rect class="blk" x="518" y="184" width="46" height="12" rx="2.5" fill="#5A5A62" style="animation-delay:0.8s"/><rect class="blk" x="518" y="168" width="46" height="12" rx="2.5" fill="#5A5A62" style="animation-delay:0.88s"/><rect class="blk" x="518" y="152" width="46" height="12" rx="2.5" fill="#A1A1AA" style="animation-delay:0.96s"/><rect class="blk" x="518" y="136" width="46" height="12" rx="2.5" fill="#A1A1AA" style="animation-delay:1.04s"/><rect x="518" y="120" width="46" height="12" rx="2.5" fill="#161618" opacity="0.55"/><rect x="518" y="104" width="46" height="12" rx="2.5" fill="#161618" opacity="0.55"/><rect x="518" y="88" width="46" height="12" rx="2.5" fill="#161618" opacity="0.55"/>
-      <text class="lbl-num" x="541.4" y="126" text-anchor="middle" font-size="16" font-weight="700" fill="#FAFAFA" style="animation-delay:1.22s">18</text>
+      <text class="lbl-num" x="541.4" y="126" text-anchor="middle" font-size="16" font-weight="700" fill="#FAFAFA" style="animation-delay:1.22s">19</text>
       <text x="541.4" y="272" text-anchor="middle" font-size="12" font-weight="700" fill="#9A9AA2">Repos</text>
     
   
